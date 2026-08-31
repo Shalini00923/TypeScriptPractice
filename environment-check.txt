@@ -1,0 +1,5 @@
+Environment Check
+
+Node.js Version: v24.18.0
+npm Version: 11.16.0
+TypeScript Version: 7.0.2
